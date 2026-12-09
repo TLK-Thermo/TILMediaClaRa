@@ -87,9 +87,9 @@ void* TILMedia_createExternalObject(const char* objectType, const char* mixtureN
       NULL);
 #endif
 }
-#endif
 #else
 void* TILMedia_createExternalObject(const char* objectType, const char* mixtureName, int flags, double* xi, int _nc, int condensingIndex, const char* instanceName);
+#endif
 #endif
 ",    Library="TILMedia190ClaRa");
   end constructor;

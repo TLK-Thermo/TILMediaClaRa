@@ -106,7 +106,6 @@ return TILMedia_NTU_createExternalObject_errorInterface(
         NULL);
 #endif
 }
-#endif
 #else
 void* TILMedia_NTU_createExternalObject(
         const char* mediumType_a,
@@ -117,6 +116,7 @@ void* TILMedia_NTU_createExternalObject(
         const int condensingIndex_b, const int sideFlag_b,
         const int calculationInputType,
         const char* instanceName);
+#endif
 #endif
 ",    Library="TILMedia190ClaRa");
   end constructor;

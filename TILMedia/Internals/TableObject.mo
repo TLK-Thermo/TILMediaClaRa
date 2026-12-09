@@ -58,9 +58,9 @@ void* TILMedia_allocateTable(const char* table, const char* parameters){
       NULL);
 #endif
 }
-#endif
 #else
 void* TILMedia_allocateTable(const char* table, const char* parameters);
+#endif
 #endif
 ",    Library="TILMedia190ClaRa");
    end constructor;
