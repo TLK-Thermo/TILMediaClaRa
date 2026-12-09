@@ -52,8 +52,8 @@ void* TILMedia_allocateTable(const char* table, const char* parameters){
     return TILMedia_allocateTable_errorInterface(
       table,
       parameters,
-      &ModelicaFormatMessage,
-      &ModelicaFormatError,
+      (int(TILMEDIATABLEALLOCATOR_CC*)(const char* _Format, ...)) ModelicaFormatMessage,
+      (int(TILMEDIATABLEALLOCATOR_CC*)(const char* _Format, ...)) ModelicaFormatError,
       NULL,
       NULL);
 #endif

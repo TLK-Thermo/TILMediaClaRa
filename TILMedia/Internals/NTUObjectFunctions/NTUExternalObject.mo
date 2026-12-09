@@ -86,8 +86,8 @@ return TILMedia_NTU_createExternalObject_errorInterface(
         condensingIndex_b, sideFlag_b,
         calculationInputType,
         instanceName,
-        &ModelicaFormatMessage,
-        &ModelicaFormatError,
+        (int(TILMEDIANTUCONSTRUCTOR_CC*)(const char* _Format, ...)) ModelicaFormatMessage,
+        (int(TILMEDIANTUCONSTRUCTOR_CC*)(const char* _Format, ...)) ModelicaFormatError,
         &TILMedia_DymosimErrorLevWrapper_NTU,
         NULL);
 #else
@@ -100,8 +100,8 @@ return TILMedia_NTU_createExternalObject_errorInterface(
         condensingIndex_b, sideFlag_b,
         calculationInputType,
         instanceName,
-        &ModelicaFormatMessage,
-        &ModelicaFormatError,
+        (int(TILMEDIANTUCONSTRUCTOR_CC*)(const char* _Format, ...)) ModelicaFormatMessage,
+        (int(TILMEDIANTUCONSTRUCTOR_CC*)(const char* _Format, ...)) ModelicaFormatError,
         NULL,
         NULL);
 #endif
