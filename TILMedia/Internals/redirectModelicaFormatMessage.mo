@@ -41,9 +41,9 @@ int TILMedia_redirectModelicaFormatMessage_wrapper(void) {
 #endif
     return 0;
 }
-#endif
 #else
 int TILMedia_redirectModelicaFormatMessage_wrapper(void);
+#endif
 #endif
 ");
 annotation(Inline=false, LateInline=true);
